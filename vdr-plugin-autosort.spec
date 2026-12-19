@@ -3,7 +3,7 @@
 Summary:	VDR plugin: Channel Autosort
 Name:		vdr-plugin-%plugin
 Version:	0.1.3
-Release:	7
+Release:	8
 Group:		Video
 License:	GPL
 URL:		https://www.copypointburscheid.de/linux/autosort.htm
@@ -18,7 +18,7 @@ This plugin performs a presortion of new channels.
 %prep
 %setup -q -n %plugin-%version
 sed -i 's,/video,%{_vdr_videodir},' scripts/*.pl README*
-%patch0 -p1
+%patch 0 -p1
 %vdr_plugin_prep
 
 %build
